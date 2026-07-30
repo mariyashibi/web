@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Frames Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        iframe {
+            border: 2px solid #ccc;
+            margin-top: 20px;
+        }
+        h2 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Different Types of Frames (using iframes)</h1>
+
+    <p>This page demonstrates how to embed content from other websites using the modern iframe tag. The old `frameset` and `frame` tags are deprecated.</p>
+
+    <hr>
+
+    <h2>Example 1: Embedding a Search Engine</h2>
+    <p>This iframe displays a portion of the DuckDuckGo homepage. Note that some websites may restrict being embedded due to security policies (e.g., X-Frame-Options).</p>
+    <iframe
+        src="https://duckduckgo.com/"
+        width="800"
+        height="500"
+        title="DuckDuckGo Search Engine">
+    </iframe>
+
+    <hr>
+
+    <h2>Example 2: Embedding a YouTube Video</h2>
+    <p>This is a common use case for iframes, allowing you to embed a video player directly into your page.</p>
+    <iframe
+        width="800"
+        height="450"
+        src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+    </iframe>
+
+</body>
+</html>

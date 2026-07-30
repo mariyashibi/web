@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>QUIZ</title>
+</head>
+<body>
+    <h2>QUIZ</h2>
+    <form id ="quizform">
+        <p>1.What does HTML stand for?</p>
+        <label><input type="radio" name="q1" value="1">HyperText Markup Language</label><br>
+        <label><input type="radio" name="q1" value="0">Home Tool Markup Language</label><br>
+        <label><input type="radio" name="q1" value="0">Hyperlink and Text Markup Language</label><br><br>
+        <p>2.Which language is used for web styling?</p>
+        <label><input type="radio" name="q2" value="0">HTML</label><br>
+        <label><input type="radio" name="q2" value="1">CSS</label><br>
+        <label><input type="radio" name="q2" value="0">Python</label><br><br>
+        <p>3.What tag is used to include javascript?</p>
+        <label><input type="radio" name="q3" value="0">&lt;JS&gt;</label><br>
+        <label><input type="radio" name="q3" value="1">&lt;script&gt;</label><br>
+        <label><input type="radio" name="q3" value="0">&lt;JavaScript&gt;</label><br><br>
+        
+        <input type="button" value="submit" onclick="CalculateScore()">
+      
+    </form>
+    <p id="result"></p>
+    <script>
+        function CalculateScore()
+        {
+            let score=0;
+            let form=document.getElementById('quizform');
+            let answers=form.querySelectorAll('input[type="radio"]:checked');
+            answers.forEach(ans=>
+                {
+                    score=score+parseInt(ans.value);
+                });
+        document.getElementById('result').innerHTML="Your Total Score:"+score+"/3";
+        }
+        </script>
+
+</body>
+</html>
+

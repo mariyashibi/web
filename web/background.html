@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Change Background Color</title>
+        <style>
+            body{
+                height: 100vh;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+        </style>
+    </head>
+        <body>
+            <button id="btn">Change Background Color</button>
+
+            <script>
+                var butn=document.getElementById("btn");
+                butn.addEventListener("click",function(){
+                    document.body.style.backgroundColor="red";
+                });
+
+                butn.addEventListener("dblclick",function(){
+                    document.body.style.backgroundColor="green";
+                });
+            </script>
+        </body>
+</html>

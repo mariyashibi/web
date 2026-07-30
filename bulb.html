@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Turn On & Off Bulb</title>
+    <style>
+        body {
+            background-color: #222;
+     
+        }
+        img {
+            width: 150px;
+            height: 250px;
+        }
+       
+    </style>
+</head>
+
+<body>
+    <center>
+    <button onclick="turnOn()">Turn On</button>
+    <img id="bulb" src="web/images/bulboff.jpeg" alt="Bulb">
+    <button onclick="turnOff()">Turn Off</button>
+
+    <script>
+        function turnOn() {
+            document.getElementById("bulb").src="web/images/bulbon.jpeg";
+        }
+
+        function turnOff() {
+            document.getElementById("bulb").src = "web/images/bulboff.jpeg";
+        }
+    </script>
+    </center>
+</body>
+</html>
+

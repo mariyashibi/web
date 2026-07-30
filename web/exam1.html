@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Club</title>
+    <link rel="stylesheet" href="exam2.css">
+    <script src="exam3.js"></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#achievement">Achievements</a>
+        <a href="#register">Membership</a>
+        <a href="#activities">Activities</a>
+    </nav>
+
+    <!-- Achievement Section -->
+    <section id="achievement">
+        <h2>Achievements</h2>
+
+        <table>
+            <tr>
+                <th>Semester</th>
+                <th>No. of Activities</th>
+            </tr>
+            <tr><td>Sem 1</td><td>5</td></tr>
+            <tr><td>Sem 2</td><td>7</td></tr>
+            <tr><td>Sem 3</td><td>6</td></tr>
+            <tr><td>Sem 4</td><td>8</td></tr>
+        </table>
+
+        <h3>Best Performing Club</h3>
+        <img src="club.jpg" alt="Club Image" width="200">
+        <p>Innovation Club</p>
+    </section>
+
+    <!-- Membership Registration -->
+    <section id="register">
+        <h2>Membership Registration</h2>
+
+        <form onsubmit="return validateForm()">
+            Name:
+            <input type="text" id="name"><br><br>
+
+            Registration Number:
+            <input type="text" id="regno"><br><br>
+
+            Mobile Number:
+            <input type="text" id="mobile"><br><br>
+
+            Year of Joining:
+            <input type="number" id="year"><br><br>
+
+            Password:
+            <input type="password" id="password"><br><br>
+
+            Confirm Password:
+            <input type="password" id="confirm"><br><br>
+
+            <input type="submit" value="Register">
+        </form>
+    </section>
+
+    <!-- Club Activities -->
+    <section id="activities">
+        <h2>Club Activities</h2>
+
+       <ul>
+    <li><a href="#" onclick="showActivity('Workshop')">Workshop</a></li>
+    <li><a href="#" onclick="showActivity('Hackathon')">Hackathon</a></li>
+    <li><a href="#" onclick="showActivity('Seminar')">Seminar</a></li>
+</ul>
+
+<div id="activityDetails"></div>
+
+
+        
+    </section>
+
+</body>
+</html>

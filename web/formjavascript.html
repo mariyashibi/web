@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <center>
+        <h2>STUDENT REGISTRATION FORM</h2>
+        <form id="regForm" onsubmit="return validateForm()">
+            <table border="1" cellpadding="5">
+                <tr>
+                    <td>First Name</td>
+                    <td><input type="text" id="fname" maxlength="30"></td>
+                </tr>
+                <tr>
+                    <td>Last Name</td>
+                    <td><input type="text" id="lname" maxlength="30"></td>
+                </tr>
+                <tr>
+                    <td>Date of Birth</td>
+                    <td><input type="date" id="dob"></td>
+                </tr>
+                <tr>
+                    <td>Email</td>
+                    <td><input type="email" id="email"></td>
+                </tr>
+                <tr>
+                    <td>Mobile</td>
+                    <td><input type="tel" id="phone" maxlength="10"></td>
+                </tr>
+                <tr>
+                    <td>Gender</td>
+                    <td>
+                        <input type="radio" name="gender">Male
+                        <input type="radio" name="gender">Female
+                    </td>
+                </tr>
+                <tr>
+                    <td>Address</td>
+                    <td><textarea id="address" rows="3" cols="25"></textarea></td>
+                </tr>
+                <tr>
+                    <td>Course Applied</td>
+                    <td>
+                        <input type="radio" name="course">MCA
+                        <input type="radio" name="course">M.Tech
+                        <input type="radio" name="course">M.Sc
+                        <input type="radio" name="course">Ph.D
+                    </td>
+                </tr>
+                <tr>
+                    <td>Password</td>
+                    <td><input type="password" id="pass" maxlength="30"></td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Reset">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </center>
+
+    <script>
+        function validateForm() {
+            let fname = document.getElementById("fname").value.trim();
+            let phone = document.getElementById("phone").value.trim();
+            let dob = document.getElementById("dob").value;
+            let courseSelected = document.querySelector('input[name="course"]:checked');
+
+            if (fname === "") {
+                alert("First Name cannot be blank!");
+                return false;
+            }
+            
+            
+            if (dob === "") {
+                alert("Please select your Date of Birth.");
+                return false;
+            } 
+
+            
+            if (isNaN(phone) || phone.length !== 10) {
+                alert("Please enter a valid 10-digit mobile number.");
+                return false;
+            }
+
+            
+            if (!courseSelected) {
+                alert("Please select a course.");
+                return false;
+            }
+
+            alert("Form Submitted Successfully!");
+            return true;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Iframe Example</title>
+  <style>
+    td
+    {
+        background-color: lightcyan;
+    }
+    ul{
+        background-color: white
+    }
+    iframe
+    {
+        background-color: beige;
+    }
+    h3{
+        font-size: larger;
+    }
+  </style>
+</head>
+<body>
+  <table border="1" width="100%" height="500">
+    <tr>
+      
+      <td width="25%" valign="top">
+        <h3>ITEMS</h3>
+        <ul>
+          <li><a href="https://en.wikipedia.org/wiki/Fruit" target="rightFrame">FRUITS</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Vegetable" target="rightFrame">VEGETABLES</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Flower" target="rightFrame">FLOWERS</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Tree" target="rightFrame">TREES</a></li>
+        </ul>
+      </td>
+
+      
+      <td width="75%">
+        <iframe name="rightFrame" width="100%" height="500" frameborder="0">
+        </iframe>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

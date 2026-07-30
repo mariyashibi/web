@@ -1,0 +1,35 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+nav a {
+    margin-right: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+section {
+    margin-top: 40px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 50%;
+}
+
+table, th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+img {
+    margin-top: 10px;
+}
+
+#eventDetails {
+    margin-top: 20px;
+    border: 1px solid gray;
+    padding: 10px;
+}

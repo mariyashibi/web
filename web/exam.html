@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Exam</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+            padding: 20px;
+        }
+        .container {
+            width: 60%;
+            margin: auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+        h2 {
+            text-align: center;
+        }
+        .question {
+            margin-bottom: 15px;
+        }
+        .btn {
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Online Exam</h2>
+
+    <form id="examForm">
+        <div class="question">
+            <p>1. Which language is used for web page structure?</p>
+            <input type="radio" name="q1" value="HTML"> HTML<br>
+            <input type="radio" name="q1" value="CSS"> CSS<br>
+            <input type="radio" name="q1" value="JavaScript"> JavaScript
+        </div>
+
+        <div class="question">
+            <p>2. Which symbol is used for comments in JavaScript?</p>
+            <input type="radio" name="q2" value="//"> //<br>
+            <input type="radio" name="q2" value="/* */"> /* */<br>
+            <input type="radio" name="q2" value="--"> --
+        </div>
+
+        <div class="question">
+            <p>3. Which HTML tag is used to link JavaScript file?</p>
+            <input type="radio" name="q3" value="script">&lt;script&gt;<br>
+            <input type="radio" name="q3" value="link">&lt;link&gt;<br>
+            <input type="radio" name="q3" value="js">&lt;js&gt;
+        </div>
+
+        <center>
+            <button type="button" class="btn" onclick="checkResult()">Submit</button>
+        </center>
+    </form>
+
+    <h3 id="result" style="text-align:center; margin-top:20px;"></h3>
+</div>
+
+<script>
+    function checkResult() {
+        let score = 0;
+
+        let q1 = document.querySelector('input[name="q1"]:checked');
+        let q2 = document.querySelector('input[name="q2"]:checked');
+        let q3 = document.querySelector('input[name="q3"]:checked');
+
+        if (q1 && q1.value === "HTML") score++;
+        if (q2 && q2.value === "//") score++;
+        if (q3 && q3.value === "script") score++;
+
+        document.getElementById("result").innerHTML = 
+            "Your Score: " + score + "/3";
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Fee Structure</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: beige;
+        }
+        h1 {
+            text-align: center;
+            background-color: blue;
+            color: white;
+            padding: 10px;
+        }
+        table {
+            width: 70%;
+            margin: auto;
+            border-collapse: collapse;
+            border: 2px solid black;
+        }
+        caption {
+            font-weight: bold;
+            margin: 10px;
+        }
+        th, td {
+            border: 2px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+    
+        th {
+            background-color: blue;
+            color: white;
+        }
+        
+        tr:nth-child(even) {
+            background-color:white;
+        }
+        tr:nth-child(odd) {
+            background-color: lightgray;
+        }
+        
+        td[rowspan="2"] {
+            color:black;
+            background-color: white;
+        }
+        td[rowspan="3"] {
+            color:black;
+            background-color:lightgray;
+        }
+    </style>
+</head>
+<body>
+    <h1>College Fee Structure</h1>
+
+    <table>
+        <caption>Academic Year 2025–2026</caption>
+        <tr>
+            <th>Program Level</th>
+            <th>Course</th>
+            <th>Duration</th>
+            <th>Fees (per year)</th>
+        </tr>
+        <tr>
+            <td rowspan="2">Undergraduate</td>
+            <td>B.Tech</td>
+            <td>4 years</td>
+            <td>₹60,000</td>
+        </tr>
+        <tr>
+            <td>B.Sc</td>
+            <td>3 years</td>
+            <td>₹35,000</td>
+        </tr>
+        <tr>
+            <td rowspan="3">Postgraduate</td>
+            <td>M.Tech</td>
+            <td>2 years</td>
+            <td>₹80,000</td>
+        </tr>
+        <tr>
+            <td>MBA</td>
+            <td>2 years</td>
+            <td>₹75,000</td>
+        </tr>
+        <tr>
+            <td>MCA</td>
+            <td>2 years</td>
+            <td>₹65,000</td>
+        </tr>
+    </table>
+</body>
+</html>

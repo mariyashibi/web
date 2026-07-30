@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mouse Over Event Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 80px;
+        }
+        img {
+            width: 250px;
+            height: 250px;
+            border-radius: 10px;
+        }
+        #text {
+            font-size: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Hover over the image to see the magic!</h2>
+    <img id="image" src="https://via.placeholder.com/250x250?text=Old+Image" 
+         onmouseover="changeContent()" 
+         onmouseout="restoreContent()">
+
+    <div id="text">This is the old content.</div>
+
+    <script>
+        function changeContent() {
+            document.getElementById("image").src = "https://via.placeholder.com/250x250?text=New+Image";
+            document.getElementById("text").innerHTML = "You are now seeing the new content!";
+        }
+
+        function restoreContent() {
+            document.getElementById("image").src = "https://via.placeholder.com/250x250?text=Old+Image";
+            document.getElementById("text").innerHTML = "This is the old content.";
+        }
+    </script>
+
+</body>
+</html>
